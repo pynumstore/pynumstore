@@ -9,6 +9,11 @@
     --card-bg:  #FFFFFF;
 }
 
+a {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -879,7 +884,7 @@ nav ul li a:hover {
     color: var(--accent);
 }
 
-#script-section .description li {
+#script-section li {
     word-wrap: break-word;
     overflow-wrap: break-word;
     white-space: normal;

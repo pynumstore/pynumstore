@@ -115,11 +115,18 @@ function renderScript() {
 
     tagsContainer.append(h2, divider);
 
+    const tagsList = document.createElement("ul");
+
+    tags.sort((a, b) => a.localeCompare(b, locale, { sensitivity: "base" }));
     for (const tag of tags) {
-      const p = document.createElement("p");
-      p.textContent = `#${tag}`;
-      tagsContainer.appendChild(p);
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.textContent = `#${tag}`;
+      a.href = `search.html?q=%23${encodeURIComponent(tag)}`;
+      li.appendChild(a);
+      tagsList.appendChild(li);
     }
+    tagsContainer.appendChild(tagsList);
   }
 }
 
