@@ -1,0 +1,184 @@
+@import "theme.css";
+
+#script-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    background-color: var(--bg);
+    padding: 80px 24px;
+}
+
+#script-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+#script-section .divider {
+    width: 48px;
+    height: 3px;
+    background-color: var(--accent);
+    margin-bottom: 28px;
+    border-radius: 2px;
+}
+
+.description, .tags {
+    max-width: 960px;
+    width: 100%;
+}
+
+#script-section .description p, #script-section .tags p {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+    font-size: 1.2rem;
+    color: var(--text);
+    padding-bottom: 12px;
+}
+
+#script-section .description ul, #script-section .tags ul {
+    padding-left: 20px;
+    margin-bottom: 12px;
+}
+
+#script-section .description a {
+    color: var(--accent);
+}
+
+#script-section li {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+    font-size: 1.2rem;
+    color: var(--text);
+}
+
+#script-section .description h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    margin-top: 24px;
+    margin-bottom: 12px;
+    color: var(--text);
+}
+
+#script-section .description h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: var(--text);
+}
+
+#script-section .description hr {
+    color: var(--border);
+    margin: 24px 0;
+}
+
+#script-section .description code {
+    background-color: var(--card-bg);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.95rem;
+    color: var(--text);
+    white-space: pre-wrap;
+}
+
+#script-section .description code.code-block,
+#script-section .description pre {
+    display: block;
+    background-color: var(--card-bg);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 6px 6px 0;
+    padding: 14px 16px;
+    margin: 10px 0;
+    overflow-x: auto;
+    font-family: 'Courier New', monospace;
+    font-size: 0.88rem;
+    color: var(--text);
+    white-space: pre;
+    line-height: 1.6;
+}
+
+#script-section .description pre code {
+    background: none;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    font-size: inherit;
+    white-space: pre;
+}
+    
+#script-section .two-columns {
+    display: flex;
+    flex-direction: row;
+    gap: 70px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+#script-section .img-wrapper {
+    display: inline-block;
+    height: 100%;
+    border-radius: 4px;
+    box-shadow: 2px 2px 2px rgba(0,0,0,0.08);
+}
+
+#script-section .img-wrapper img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+#script-section .script-info {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+#script-section .script-info .name {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    line-height: 1.35;
+    color: var(--text);
+    margin-top: -8px;
+}
+
+#script-section .script-info p {
+    letter-spacing: 1px;
+    color: var(--text);
+}
+    
+#script-section .script-info .creator a{
+    color: inherit;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 2px;
+    color: var(--text);
+}
+
+#script-section .btn {
+    display: inline-block;
+    background-color: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    padding: 14px 36px;
+    border-radius: 4px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#script-section .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(192, 57, 43, 0.4);
+}

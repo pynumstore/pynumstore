@@ -1,0 +1,156 @@
+#scripts {
+    flex: 1;
+    background-color: var(--bg);
+    padding: 80px 24px;
+}
+    
+#scripts .section-inner {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+#scripts a {
+    color: inherit;
+    text-decoration: none;
+}
+
+#scripts h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    margin-bottom: 18px;
+    line-height: 1.2;
+}
+
+
+#scripts h2 span {
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+#scripts .divider {
+    width: 48px;
+    height: 3px;
+    background-color: var(--accent);
+    margin-bottom: 28px;
+    border-radius: 2px;
+}
+
+#scripts .scripts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: fit-content;
+    gap: 28px;
+    margin-top: 40px;
+}
+
+#scripts .card {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    padding: 28px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#scripts .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+}
+    
+#scripts .card .card-tag {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 2px;
+}
+
+#scripts .card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    line-height: 1.35;
+}
+
+#scripts .img-wrapper {
+    display: inline-block;
+    aspect-ratio: 320 / 241;
+    overflow: hidden;
+    border-radius: 4px;
+    box-shadow: 2px 2px 2px rgba(0,0,0,0.08);
+}
+
+#scripts .img-wrapper img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+#scripts .card.skeleton {
+    cursor: default;
+}
+#scripts .card.skeleton:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+#scripts .skeleton-line {
+    border-radius: 4px;
+    background: linear-gradient(90deg, #ECE7DD 25%, #F7F4EE 50%, #ECE7DD 75%);
+    background-size: 200% 100%;
+    animation: pns-skeleton 1.6s ease-in-out infinite;
+}
+
+#scripts .skeleton-creator   { width: 70px;  height: 0.8rem; margin-bottom: 6px; }
+#scripts .skeleton-title { width: 110px; height: 1.4rem; margin-bottom: 4px; }
+
+#scripts .img-wrapper.skeleton-img {
+    width: 220px;
+    border: none;
+    box-shadow: none;
+    margin-top: 12px;
+    background: linear-gradient(90deg, #ECE7DD 25%, #F7F4EE 50%, #ECE7DD 75%);
+    background-size: 200% 100%;
+    animation: pns-skeleton 1.6s ease-in-out infinite;
+}
+
+@keyframes pns-skeleton {
+    0%   { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #scripts .skeleton-line,
+    #scripts .img-wrapper.skeleton-img {
+        animation: none;
+        background: #ECE7DD;
+    }
+}
+
+#pagination {
+    display:flex;
+    justify-content:center;
+    gap:8px;
+    margin-top:40px;
+}
+
+
+#pagination a {
+    padding:6px 12px;
+    border-radius:20px;
+    border:1px solid rgba(0,0,0,0.12);
+    text-decoration:none;
+    color:var(--muted);
+}
+
+
+#pagination a:hover {
+    border-color:var(--accent);
+    color:var(--accent);
+}
+
+
+#pagination a.active {
+    background:var(--accent);
+    color:white;
+    border-color:var(--accent);
+}

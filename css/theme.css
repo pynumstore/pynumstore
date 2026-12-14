@@ -1,0 +1,151 @@
+:root {
+    --bg:       #F8F5F0;
+    --text:     #1C1C1C;
+    --muted:    #777;
+    --accent:   #C0392B;
+    --nav-bg:   #1C1C1C;
+    --nav-text: #F8F5F0;
+    --border:   #1f1f1f;
+    --card-bg:  #FFFFFF;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.7;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+html.i18n-pending {
+  visibility: hidden;
+}
+
+nav {
+    background-color: var(--nav-bg);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+
+nav .nav-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+}
+
+nav .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--nav-text);
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+
+nav .logo span {
+    color: var(--accent);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 8px;
+}
+
+nav ul li a {
+    color: var(--nav-text);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 8px 14px;
+    border-radius: 4px;
+    transition: background 0.2s, color 0.2s;
+}
+
+nav ul li a:hover {
+    background-color: var(--accent);
+    color: #fff;
+}
+
+.lang-switch {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: 1.25rem;
+    padding-left: 1.25rem;
+    border-left: 1px solid rgba(248, 245, 240, 0.18);
+}
+
+.lang-switch button {
+    background: none;
+    border: 1px solid rgba(248, 245, 240, 0.35);
+    color: var(--nav-text);
+    border-radius: 20px;
+    padding: 4px 11px;
+    cursor: pointer;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    opacity: 0.65;
+    transition: background-color 0.2s, border-color 0.2s, opacity 0.2s;
+}
+
+.lang-switch button:hover { opacity: 1; border-color: var(--nav-text); }
+.lang-switch button.active {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+    opacity: 1;
+}
+
+footer {
+    background-color: #111;
+    color: #777;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.85rem;
+}
+
+footer span {
+    color: var(--accent);
+}
+
+footer a {
+    color: #777;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--accent);
+}
+
+.legal-updated {
+    color: var(--muted);
+    font-style: italic;
+    margin-bottom: 8px;
+}

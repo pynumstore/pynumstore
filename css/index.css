@@ -1,0 +1,64 @@
+@import "theme.css";
+@import "cards.css";
+
+#welcome {
+    background-color: var(--nav-bg);
+    color: var(--nav-text);
+    padding: 25px 24px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+#welcome::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 30% 50%, #3d0f0a 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 50%, #0d1a2e 0%, transparent 60%);
+}
+
+#welcome .hero-content {
+    position: relative;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+#welcome .tag {
+    display: inline-block;
+    background-color: var(--accent);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+}
+
+#welcome h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+#welcome .btn {
+    display: inline-block;
+    background-color: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    padding: 14px 36px;
+    border-radius: 4px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#welcome .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(192, 57, 43, 0.4);
+}
