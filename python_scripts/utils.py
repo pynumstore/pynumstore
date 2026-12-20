@@ -516,7 +516,7 @@ class HTMLParser:
             for imp in imports:
                 tags.append(imp[1].lower().strip())
         for tag in tags:
-            if tag not in ["math", "cmath", "mathplotlib.pyplot", "numpy", "turtle", "random", "kandinsky", "ion", "time", "micropython"]:
+            if tag not in ["math", "cmath", "matplotlib.pyplot", "numpy", "turtle", "random", "kandinsky", "ion", "time", "micropython"]:
                 tags.insert(0, "external-library")
                 break
         if "ion" in tags and "kandinsky" in tags:
@@ -529,7 +529,7 @@ class HTMLParser:
             tags.insert(0, "graphics")
         if "kandinsky" in tags and "ion" not in tags and "time" in tags:
             tags.insert(0, "animation")
-        if "mathplotlib.pyplot" in tags:
+        if "matplotlib.pyplot" in tags:
             tags.insert(0, "plot")
         if "cmath" in tags and "kandinsky" in tags:
             tags.insert(0, "complex-graphics")
