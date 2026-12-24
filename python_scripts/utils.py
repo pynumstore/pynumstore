@@ -375,7 +375,7 @@ class PageParser:
                                 strip=True,
                                 strip_comments=True
                                 )
-        return fragment
+        return fragment.strip()
 
     def parse_pynumstore_tags(self, soup: BeautifulSoup) -> list:
         """
