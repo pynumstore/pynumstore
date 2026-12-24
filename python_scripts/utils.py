@@ -309,7 +309,7 @@ class PageParser:
             tags = self.parse_pynumstore_tags(soup)
         except NotFoundError as e:
             raise NotFoundError("Failed to parse tags: " + str(e))
-
+        """
         time.sleep(1.5)
         loader = playright_page.locator(".loader")
         if loader.count() > 0:
@@ -321,7 +321,8 @@ class PageParser:
                 canvas.screenshot(path=thumbnail)
             except Exception as e:
                 raise NotFoundError("Failed to take screenshot: " + str(e))
-
+        """
+        thumbnail = f"data/thumbnails/{creator}_{name}.png"
         return {
             "name": name,
             "creator": creator,
